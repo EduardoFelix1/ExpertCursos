@@ -1,0 +1,38 @@
+/* PORTAL DO ALUNO */
+.portal-container {
+    background: var(--text-main);
+    border: 2px solid var(--text-muted);
+    border-radius: 20px;
+    padding: 50px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.portal-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin: 35px 0;
+}
+
+.portal-item {
+    background: var(--bg-light);
+    padding: 18px;
+    border-radius: 10px;
+    font-weight: 600;
+    text-align: left;
+}
+
+.fas {
+    color:#0052a3
+}
+.fas.fa-external-link-alt{
+    color: rgb(255, 255, 255);
+}
+
+.section-title.portal{
+    color: #ffffff;
+}
+.section-subtitle.portal{
+    color: #c8d0db;
+}

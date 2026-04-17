@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="assets/img/logo FAVICON.png">
+    <title>Expert Cursos | Profissionalismo na Saúde</title>
+    <link rel="stylesheet" href="style.css?v=2.1">
+    <link rel="stylesheet" href="0NavBarBase.css?v=2.1">
+    <link rel="stylesheet" href="1hero.css?v=2.1">
+    <link rel="stylesheet" href="2quemsomos.css?v=2.1">
+    <link rel="stylesheet" href="3seloMEChome.css?v=2.1">
+    <link rel="stylesheet" href="4cursos.css?v=2.1">
+    <link rel="stylesheet" href="5InscricoesAbertas.css?v=2.1">
+    <link rel="stylesheet" href="6alunosContratados.css?v=2.1">
+    <link rel="stylesheet" href="7PortalDoAluno.css?v=2.1">
+    <link rel="stylesheet" href="8Modal.css?v=2.1">
+    <script src="main.js?v=2" defer></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+</head>
+<body>
+
+<header class="navbar">
+    <div class="container">
+        <a href="#inicio" class="logo">
+            <img src="assets/img/logoHEADER.png" alt="Expert Cursos">
+        </a>
+
+        <button class="menu-toggle" aria-label="Abrir menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <div class="menu-overlay"></div>
+
+        <nav class="nav-links">
+            <a href="https://e-certificado.com/login/">Acesse seu Certificado</a>
+            <a href="#lista-cursos">Cursos</a>
+            <a href="#inscricoes">Inscrições Abertas</a>
+            <a href="#portal">Portal do Aluno</a>
+        </nav>
+    </div>
+</header>
+
+
+<div class="social-float">
+    <a href="https://www.instagram.com/expertcursosbr" class="float-btn instagram" target="_blank">
+            <i class="fab fa-instagram"></i>
+            <span class="tooltip">Instagram</span>
+    </a>
+    <a href="" class="float-btn whatsapp" target="_blank">
+            <i class="fab fa-whatsapp"></i>
+            <span class="tooltip">WhatsApp</span>
+    </a>
+</div>
+
+
+<section id="inicio" class="hero">
+    <div class="hero-slider">
+        <div class="slide active slide1"></div>
+        <div class="slide slide2"></div>
+        <div class="slide slide3"></div>
+        <div class="slide slide4"></div>
+    </div>
+
+    <div class="container">
+        <div class="hero-content">
+            <h1>Formação em saúde que prepara você para o mercado de verdade.</h1>
+            <p class="subheadline">Cursos práticos na área da saúde, com rotina real, método e direcionamento profissional.</p>
+        </div>
+    </div>
+</section>
+
+
+<section id="sobre" class="about section-padding">
+    <div class="container">
+        <div class="about-wrapper">
+            
+            <div class="about-text">
+                <span class="tagline reveal reveal">Nossa Instituição</span>
+                <h2 class="reveal">Quem Somos</h2>
+                <p class="reveal reveal-small text">A Expert Cursos é uma instituição de referência em capacitação para profissionais da saúde. Nossa missão é oferecer formação de alta qualidade, aliando teoria e prática em um ambiente dinâmico.</p>
+                <p class="reveal reveal-small text">Preparamos nossos alunos para os desafios reais do mercado hospitalar e clínico com excelência e ética.</p>
+
+                <div class="about-stats reveal reveal-small">
+                    <div class="stat-box">
+                        <span class="stat-number">+5.000</span>
+                        <span class="stat-desc">Alunos Formados</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-box">
+                        <span class="stat-number">+8</span>
+                        <span class="stat-desc">Anos no Mercado</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="about-image reveal reveal-small">
+                <div class="image-container">
+                    <img src="assets/img/wmremove-transformed.jpeg" class="main-img" alt="Alunos Expert Cursos">
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<section id="mec-inicio" class="mec-section inicio">
+  <div class="mec-box">
+    <img class="reveal" src="assets/img/selo-mec.png" alt="Reconhecimento MEC">
+    <h2 class="reveal">Reconhecimento e Credibilidade</h2>
+    <p class="reveal reveal-small">
+      A Expert Cursos atua de acordo com as diretrizes do Ministério da Educação (MEC),
+      garantindo qualidade de ensino, segurança e certificação válida em todo o Brasil.
+    </p>
+  </div>
+</section>
+
+
+<section id="lista-cursos" class="courses section-padding bg-light">
+    <div class="container">
+        <h2 class="section-title text-center reveal">Nossos Cursos</h2>
+        <p class="section-subtitle text-center reveal reveal-small">Capacitação profissional reconhecida em todo o Brasil.</p>
+
+        <div class="courses-carousel reveal">
+            <button class="carousel-btn prev">‹</button>
+
+            <div class="carousel-track ">
+                <div class="course-card">
+                    <h3>Imaginologia e Posicionamento Radiológico com Patologia Associada</h3>
+                    <p>Muito além do posicionamento técnico. Entenda a patologia associada.</p>
+                    <a href="javascript:void(0)" class="details" onclick="openCourseModal('Imaginologia e Posicionamento', '<p><b>Muito além do posicionamento técnico.</b></p><p>Neste curso, o aluno aprende a executar os exames corretamente entendendo a patologia associada.</p>')">Ver detalhes </a>
+                </div>
+
+                <div class="course-card">
+                    <h3>Imobilização Ortopédica</h3>
+                    <p>Aprenda na prática as principais técnicas de imobilização.</p>
+                    <a href="javascript:void(0)" class="details" onclick="openCourseModal('Imobilização Ortopédica', '<p>Formação prática e atualizada para atuação hospitalar.</p>')">Ver detalhes </a>
+                </div>
+
+                <div class="course-card">
+                    <h3>Arco Cirúrgico</h3>
+                    <p>Capacitação avançada para centros cirúrgicos.</p>
+                    <a href="javascript:void(0)" class="details" onclick="openCourseModal('Arco Cirúrgico', '<p>Formação especializada para atuação no centro cirúrgico.</p>')">Ver detalhes </a>
+                </div>
+
+                <div class="course-card">
+                    <h3>Radiologia Forense</h3>
+                    <p>Técnicas radiológicas aplicadas à investigação criminal.</p>
+                    <a href="javascript:void(0)" class="details" onclick="openCourseModal('Radiologia Forense', '<p>Radiologia aplicada à perícia forense.</p>')">Ver detalhes </a>
+                </div>
+
+                <div class="course-card">
+                    <h3>Socorrista</h3>
+                    <p>Treinamento intensivo para atendimento pré-hospitalar.</p>
+                    <a href="javascript:void(0)" class="details" onclick="openCourseModal('Socorrista', '<p>Curso completo para urgências e emergências.</p>')">Ver detalhes </a>
+                </div>
+            </div>
+
+            <button class="carousel-btn next">›</button>
+        </div>
+    </div>
+</section>
+
+
+<section id="inscricoes" class="enroll-section">
+    <div class="container"> <div class="section-header">
+            <h2 class="section-title text-center reveal">Inscrições Abertas</h2>
+            <p class="section-subtitle text-center reveal reveal-small"> 
+                Formação reconhecida, com início imediato e certificação válida em todo o Brasil. 
+            </p>
+        </div>
+
+        <div class="swiper slider-geral reveal">
+            <div class="swiper-wrapper">
+
+                <div class="swiper-slide">
+                    <div class="enroll-card">
+                        <div class="course-img">
+                            <img src="assets/img/CRIATIVO15.jpeg" alt="Radiologia Forense">
+                            <span class="badge">Vagas Abertas</span>
+                        </div>
+                        <div class="course-info">
+                            
+                            <span class="mec-badge">✔ Certificação reconhecida pelo MEC</span>
+                            <div class="course-details">
+                                <span><i class="far fa-calendar-alt"></i> Aos Domingos</span>
+                                <span><i class="far fa-clock"></i> 240 Horas</span>
+                            </div>
+                            <a href="https://wa.me/558597351694" class="btn-course">Faça sua matrícula</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="enroll-card">
+                        <div class="course-img">
+                            <img src="assets/img/CRIATIVO14.png" alt="Radiologia Forense">
+                            <span class="badge um">Vagas Esgotadas</span>
+                        </div>
+                        <div class="course-info">
+                            
+                            <span class="mec-badge">✔ Certificação reconhecida pelo MEC</span>
+                            <div class="course-details">
+                                <span><i class="far fa-calendar-alt"></i> Aos Domingos</span>
+                                <span><i class="far fa-clock"></i> 240 Horas</span>
+                            </div>
+                            <a href="https://wa.me/558597351694" class="btn-course">Faça sua matrícula</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="enroll-card">
+                        <div class="course-img">
+                            <img src="assets/img/CRIATIVO13.png" alt="Radiologia Forense">
+                            <span class="badge um">Vagas Esgotadas</span>
+                        </div>
+                        <div class="course-info">
+                            
+                            <span class="mec-badge">✔ Certificação reconhecida pelo MEC</span>
+                            <div class="course-details">
+                                <span><i class="far fa-calendar-alt"></i> Aos Domingos</span>
+                                <span><i class="far fa-clock"></i> 240 Horas</span>
+                            </div>
+                            <a href="https://wa.me/558597351694" class="btn-course">Faça sua matrícula</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="enroll-card">
+                        <div class="course-img">
+                            <img src="assets/img/CRIATIVO12.png" alt="Arco Cirúrgico">
+                            <span class="badge um">Vagas Esgotadas</span>
+                        </div>
+                        <div class="course-info">
+                            
+                            <span class="mec-badge">✔ Certificação reconhecida pelo MEC</span>
+                            <div class="course-details">
+                                <span><i class="far fa-calendar-alt"></i> Aos Domingos</span>
+                                <span><i class="far fa-clock"></i> 240 Horas</span>
+                            </div>
+                            <a href="https://wa.me/558597351694" class="btn-course">Faça sua matrícula</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="enroll-card">
+                        <div class="course-img">
+                            <img src="assets/img/CRIATIVO11.png" alt="Arco Cirúrgico">
+                            <span class="badge um">Vagas Esgotadas</span>
+                        </div>
+                        <div class="course-info">
+                            
+                            <span class="mec-badge">✔ Certificação reconhecida pelo MEC</span>
+                            <div class="course-details">
+                                <span><i class="far fa-calendar-alt"></i> Aos Domingos</span>
+                                <span><i class="far fa-clock"></i> 1200 Horas</span>
+                            </div>
+                            <a href="https://wa.me/558597351694" class="btn-course">Faça sua matrícula</a>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="swiper-slide">
+                    <div class="enroll-card">
+                        <div class="course-img">
+                            <img src="assets/img/CRIATIVO11.png" alt="Arco Cirúrgico">
+                            <span class="badge um">Vagas Abertas</span>
+                        </div>
+                        <div class="course-info">
+                            
+                            <span class="mec-badge">✔ Certificação reconhecida pelo MEC</span>
+                            <div class="course-details">
+                                <span><i class="far fa-calendar-alt"></i> Aos Domingos</span>
+                                <span><i class="far fa-clock"></i> 1200 Horas</span>
+                            </div>
+                            <a href="https://wa.me/558597351694" class="btn-course">Faça sua matrícula</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div> <div class="swiper-pagination"></div>
+        </div> 
+    </div>
+</section>
+
+
+<section class="hired-section">
+    <div class="container">
+        <h2 class="section-title inscricoes text-center reveal  alunos-contratados">Alguns dos alunos contratados</h2>
+        <p class="section-subtitle inscricoes text-center reveal reveal-small">Resultados reais de quem passou pela nossa formação</p>
+
+        <div class="swiper-container-main rev">
+            <div class="swiper slider-geral">
+                <div class="swiper-wrapper">
+                    
+                    <div class="swiper-slide">
+                        <div class="hired-card">
+                            <div class="hired-img">
+                                <img src="assets/img/WhatsApp Image 2026-01-29 at 13.21.56.jpeg" alt="Ana">
+                            </div>
+                            <div class="hired-info">
+                                <h4>Naiara Castelo • Rosãngela Sousa</h4>
+                                <span class="hired-details">Técnica em Radiologia • Técnica em Imobilização-Ortopédica</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="hired-card">
+                            <div class="hired-img">
+                                <img src="assets/img/WhatsApp Image 2026-01-29 at 13.21.57 (1).jpeg" alt="Ana">
+                            </div>
+                            <div class="hired-info">
+                                <h4>Maria Eduarda</h4>
+                                <span class="hired-details">• Técnica em Imobilização-Ortopédicaㅤㅤㅤㅤㅤㅤㅤㅤㅤ</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="hired-card">
+                            <div class="hired-img">
+                                <img src="assets/img/WhatsApp Image 2026-01-29 at 13.21.57.jpeg" alt="Ana">
+                            </div>
+                            <div class="hired-info">
+                                <h4>Soraya Bizerra • Natalia Gomes</h4>
+                                <span class="hired-details">Técnica em Imobilização-Ortopédica • Técnica em Imobilização-Ortopédica</span>
+                            </div>
+                        </div>
+                    </div>
+
+
+                </div>
+            </div>
+            <div class="swiper-pagination"></div>
+        </div>
+    </div>
+</section>
+
+
+<div id="imageModal" class="modal" onclick="closeModal()">
+    <span class="close">&times;</span>
+    <img class="modal-content" id="imgFull">
+</div>
+
+
+<section class="features section-padding text-center">
+        <div class="container">
+            <h2 class="section-title reveal text-center">Por que escolher a Expert</h2>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <i class="fas fa-user-md reveal"></i>
+                    <h4 class="reveal">Professores Atuantes</h4>
+                    <p class="reveal reveal-small">Aprenda com quem vive o mercado diariamente.</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-stethoscope reveal"></i>
+                    <h4 class="reveal"> Foco Prático </h4>
+                    <p class="reveal reveal-small">Metodologia voltada para a aplicação real imediata.</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-headset reveal"></i>
+                    <h4 class="reveal">Suporte Total</h4>
+                    <p class="reveal reveal-small">Acompanhamento personalizado durante sua jornada.</p>
+                </div>
+            </div>
+        </div>
+</section>
+
+
+<section class="feedback-section">
+    <div class="container">
+        <h2 class="section-title text-center reveal">Feedback dos Alunos</h2>
+        <p class="section-subtitle text-center reveal">
+            Depoimentos reais de quem viveu a experiência
+        </p>
+
+        <div class="swiper slider-geral reveal">
+            <div class="swiper-wrapper">
+                
+                <div class="swiper-slide">
+                    <div class="video-card">
+                        <video src="assets/vd/WhatsApp Video 2026-01-29 at 13.26.03.mp4" controls preload="metadata"></video>
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="video-card">
+                        <video src="assets/vd/WhatsApp Video 2026-01-29 at 13.26.09.mp4" controls preload="metadata"></video>
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="video-card">
+                        <video src="assets/vd/WhatsApp Video 2026-01-29 at 13.26.59.mp4" controls preload="metadata"></video>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="swiper-pagination"></div>
+            <div class="swiper-button-next"></div>
+            <div class="swiper-button-prev"></div>
+        </div>
+    </div>
+</section>
+
+
+
+<section id="portal" class="portal section-padding text-center">
+        <div class="container">
+            <div class="portal-container reveal">
+                <h2 class="section-title portal reveal">Portal do Aluno</h2>
+                <p class="section-subtitle portal reveal-small">Acesse sua área exclusiva para acompanhar seu progresso.</p>
+                <div class="portal-grid">
+                    <div class="portal-item reveal"><i class="fas fa-file-alt"></i> Notas e avaliações</div>
+                    <div class="portal-item reveal"><i class="fas fa-folder-open"></i> Documentos</div>
+                </div>
+                <a href="https://oeducador.com/" class="btn btn-portal btn-primary reveal">Acessar Portal do Aluno <i class="fas fa-external-link-alt"></i></a>
+            </div>
+                
+        </div>
+</section>
+
+
+<section class="final-cta section-padding">
+    <div class="container cta">
+        <div class="cta-card reveal">
+            <h2 class="reveal">Pronto para transformar sua carreira?</h2>
+            <p class="reveal-small">Entre em contato conosco e descubra como nossos cursos podem impulsionar seu desenvolvimento profissional na área da saúde.</p>
+            
+                <div class="cta-buttons">
+                    <a href="https://wa.me/558597351694" class="btn btn-primary reveal">
+                        <i class="fab fa-whatsapp"></i> Falar com um consultor
+                    </a>    
+
+
+
+
+
+
+
+                    
+                </div>
+        </div>
+    </div>
+</section>
+
+
+<section id="mec-final" class="mec-section final">
+  <div class="mec-container reveal">
+    <img src="assets/img/selo-mec.png" alt="Curso Reconhecido pelo MEC">
+    <div>
+      <strong>Instituição com cursos reconhecidos pelo MEC</strong>
+      <p>Certificação válida em todo o território nacional</p>
+    </div>
+  </div>
+</section>
+
+
+<footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>Expert Cursos</h4>
+                    <p>Formação profissional com excelência e foco no mercado.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Contato</h4>
+                    <p><i class="fab fa-whatsapp"></i> (85) 9735-1694</p>
+                    <p><i class="fas fa-envelope"></i> adm@contatoexpertcursos.com</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Informações</h4>
+                    <a href="#">Política de Privacidade</a>
+                    <a href="#">Termos de Uso</a>
+                </div>
+                <div class="footer-col">
+                <h4>Certificação</h4>
+                <div id="selo-ec"></div>
+                    <script src="https://e-certificado.com/js/selo_ec193x60.js"></script>
+                </div>
+                </div>  
+            <div class="copyright">
+                &copy; 2024 Expert Cursos. Todos os direitos reservados. | CNPJ: 37.289.242/0001-57
+            </div>
+        </div>
+</footer>
+
+
+<div id="courseDetailsModal" class="modal-overlay">
+    <div class="modal-card">
+        <button class="modal-close" onclick="closeCourseModal()">&times;</button>
+        <h2 id="modalTitle">Título do Curso</h2>
+        <hr>
+        <div id="modalContent" class="modal-body">
+            </div>
+        <div class="modal-footer">
+            <a href="https://wa.me/558597351694" class="btn btn-primary">Falar com Consultor</a>
+        </div>
+    </div>
+</div>
+
+
+</body>
+</html>

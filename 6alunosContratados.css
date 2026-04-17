@@ -1,0 +1,189 @@
+/*ALUNOS CONTRATADOS*/
+
+/* Limita a seção para não ter scroll lateral */
+.hired-section {
+    overflow: hidden; 
+    padding: 60px 0;
+    width: 100%;
+}
+
+.swiper-container-main {
+    position: relative;
+    max-width: 100%;
+    margin: 0 auto;
+}
+
+/* Ajuste das Imagens para não ficarem cortadas como na foto */
+.hired-img {
+    width: 100%;
+    /* Mudamos de 16/7 para algo que combine com suas fotos verticais */
+    aspect-ratio: 3 / 4; 
+    background: #f2f4f7;
+    overflow: hidden;
+}
+
+.hired-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain; /* 👈 Use 'contain' se não quiser cortar NADA da arte original */
+    background-color: #000; /* Fundo preto caso a imagem não preencha tudo */
+    display: block;
+    border-radius: 15px 15px 0px 0px;
+}
+
+/* Corrigindo a Paginação (Bolinhas) */
+.swiper-pagination {
+    position: relative !important; /* Retira do topo da imagem */
+    bottom: 0 !important;
+    margin-top: 25px;
+}
+
+/* Estilo para garantir que o card não estique */
+.hired-card {
+    max-width: 350px;
+    margin: 0 auto;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.hired-details {
+    display: flex;
+    justify-content: space-between;
+    margin: 15px 0;
+    font-size: 0.85rem;
+    color: #666;
+}
+
+.hired-info {
+    padding: 20px;
+}
+
+.slider-geral {
+    padding-bottom: 45px !important; /* Abre espaço embaixo para as bolinhas */
+}
+
+.swiper-pagination {
+    bottom: 5px !important; /* Posiciona as bolinhas no final do padding */
+}
+
+/* 1. Garante que o container do Swiper não corte o que está embaixo */
+.slider-geral {
+    overflow: visible !important; 
+    padding-bottom: 70px !important; /* Espaço extra generoso para as bolinhas */
+}
+
+/* 2. Força a paginação a aparecer e ficar na frente de tudo */
+.swiper-pagination {
+    position: absolute !important;
+    bottom: 5px !important; /* Ajusta a distância do fundo */
+    left: 0 !important;
+    width: 100% !important;
+    z-index: 999 !important; /* Garante que fique acima de qualquer fundo ou card */
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    gap: 8px;
+}
+
+/* 3. Estilo visual das bolinhas para garantir visibilidade */
+.swiper-pagination-bullet {
+    width: 12px !important;
+    height: 12px !important;
+    background: #004aad !important; /* Cor azul forte */
+    opacity: 0.3 !important;
+    border-radius: 50% !important;
+    display: inline-block !important;
+}
+
+.swiper-pagination-bullet-active {
+    opacity: 1 !important;
+    width: 28px !important; /* Formato de pílula para destacar a ativa */
+    border-radius: 6px !important;
+}
+@media (max-width: 768px) {
+    .alunos-contratados{
+        font-size: 1.6rem;
+    }
+}
+
+
+
+.feedback-section {
+    padding: 80px 0;
+    background: linear-gradient(180deg, #f8f9fb 0%, #ffffff 100%);
+}
+
+/* Container do vídeo com proporção de smartphone */
+.video-card {
+    background: #000;
+    border-radius: 20px; /* Bordas bem arredondadas */
+    overflow: hidden;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.1); /* Sombra suave */
+    transition: transform 0.3s ease;
+    /* Força uma proporção vertical (9:16) típica de celular */
+    aspect-ratio: 9 / 16; 
+    max-width: 300px;
+    margin: 10px auto; /* Centraliza no slide */
+}
+
+.video-card:hover {
+    transform: scale(1.02);
+}
+
+.video-card video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Faz o vídeo preencher todo o card */
+    display: block;
+}
+
+/* Ajuste das setas para não ficarem em cima do vídeo no mobile */
+.feedback-section .swiper-button-next, 
+.feedback-section .swiper-button-prev {
+    background: white;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    color: #333;
+}
+
+.feedback-section .swiper-button-next::after, 
+.feedback-section .swiper-button-prev::after {
+    font-size: 16px;
+}
+
+/* Esconde as setas no Desktop por padrão */
+@media (min-width: 1025px) {
+    .feedback-section .swiper-button-next, 
+    .feedback-section .swiper-button-prev {
+        display: none !important;
+    }
+}
+
+/* Garante que elas apareçam no Mobile/Tablet */
+@media (max-width: 1024px) {
+    .feedback-section .swiper-button-next, 
+    .feedback-section .swiper-button-prev {
+        display: flex !important;
+    }
+}
+
+/* No Mobile */
+@media (max-width: 1024px) {
+    .swiper-button-next, 
+    .swiper-button-prev {
+        display: flex !important; /* Força aparecer */
+        z-index: 100 !important; /* Garante que fiquem na frente do vídeo */
+        pointer-events: auto !important; /* Garante que o clique funcione */
+        background: rgba(255, 255, 255, 0.8); /* Fundo para facilitar o clique */
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+    }
+
+    /* Posicionamento para não cobrir o play do vídeo no centro */
+    .swiper-button-next { right: 5px !important; }
+    .swiper-button-prev { left: 5px !important; }
+}

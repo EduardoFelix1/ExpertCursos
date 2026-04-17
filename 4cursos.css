@@ -1,0 +1,285 @@
+/* ===============
+   CURSOS CAROUSEL 
+   =============== */
+
+.courses-carousel {
+    position: relative;
+    overflow: hidden;
+    margin-top: 50px;
+}
+.carousel-track {
+    display: flex;
+    gap: 25px;
+    transition: transform .45s ease;
+}
+.course-card {
+    min-width: 320px;
+    background: var(--white);
+    padding: 35px;
+    border-radius: var(--radius);
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow);
+    transition: transform .3s, box-shadow .3s;
+}
+.course-card {
+    background: var(--white);
+    padding: 35px;
+    border-radius: var(--radius);
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow);
+    transition: 0.3s;
+}
+.course-card::before {
+  content: "";
+  display: block;
+  height: 4px;
+  width: 100%;
+  background: linear-gradient(90deg, #2563eb, #60a5fa);
+  border-radius: 12px 12px 0 0;
+}
+.course-card a {
+  font-weight: 600;
+  position: relative;
+}
+.course-card a::after {
+  content: "→";
+  margin-left: 6px;
+  transition: margin-left 0.2s ease;
+}
+.course-card:hover a::after {
+  margin-left: 12px;
+}
+.carousel-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    border: none;
+    background: var(--primary);
+    color: #fff;
+    font-size: 26px;
+    cursor: pointer;
+    z-index: 5;
+    opacity: 0.9;
+    box-shadow: 0 8px 20px rgba(0,0,0,.2);
+}   
+.carousel-btn:hover {
+    opacity: 1;
+}
+.carousel-wrapper {
+    position: relative;
+    overflow: hidden; /* impede ver área vazia */
+}
+.carousel-track {
+    display: flex;
+    gap: 25px;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    scrollbar-width: none; /* Firefox */
+}
+.carousel-track::-webkit-scrollbar {
+    display: none; /* Chrome */
+}
+.carousel-btn.prev { left: 10px; }
+.carousel-btn.next { right: 10px; }
+.carousel-btn:disabled {
+    opacity: 0.3;
+    cursor: not-allowed;
+}
+.course-card:hover { transform: translateY(-8px); border-color: var(--primary); }
+.course-card h3 { margin-bottom: 15px; font-size: 1.3rem; }
+.course-card p { color: var(--text-muted); margin-bottom: 20px; font-size: 0.95rem; }
+.course-card .details { color: var(--primary); font-weight: 700; text-decoration: none; }
+
+.courses-carousel {
+    display: flex;
+    gap: 25px;
+    overflow-x: auto; /* Permite scroll lateral no mobile */
+    padding: 20px 5px;
+    scroll-behavior: smooth;
+    scrollbar-width: none; /* Esconde barra no Firefox */
+    scroll-snap-type: x mandatory;
+    
+}
+#lista-cursos {
+    background: #f6f8fc; /* ou var(--bg-light) se tiver */
+    overflow: hidden;
+}
+.courses-carousel::-webkit-scrollbar { display: none; } /* Esconde barra no Chrome/Safari */
+.course-card {
+    min-width: 320px; /* Largura do card */
+    background: #fff;
+    border-radius: 15px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease;
+    scroll-snap-align: start;
+}
+.course-card:hover {
+    transform: none;
+}
+
+/* ===== SECTION NOSSOS CURSOS (FUNDO AZUL) ===== */
+#lista-cursos {
+  background: linear-gradient(
+    180deg,
+    #c4c4c4 0%,
+    #123a6f 30%,
+    #123a6f 45%,
+    #123a6f 100%
+  );
+  padding: 120px 0;
+  overflow: hidden;
+}
+
+
+#lista-cursos .section-title {
+  color: #ffffff;
+}
+
+.section-title {
+  font-size: 2.6rem;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+#lista-cursos .section-subtitle{
+  text-align: center;
+  color: rgba(255,255,255,0.75);
+  font-size: 1rem;
+  margin-bottom: 50px;
+}
+
+
+
+/* ===== CARDS EM DESTAQUE ===== */
+#lista-cursos .course-card {
+  background: #ffffff;
+  border: none;
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.15);
+}
+
+#lista-cursos .course-card::before {
+  background: linear-gradient(90deg, oklch(23.709% 0.04318 264.051), #3b82f6);
+}
+
+/* ===== BOTÕES DO CARROSSEL ===== */
+#lista-cursos .carousel-btn {
+  background: #000000;
+  color: #ffffff;
+}
+
+#lista-cursos .carousel-btn:hover {
+  background: #0052a3;
+}
+
+
+
+@media (max-width: 480px) {
+    .course-card {
+        min-width: 85vw; /* O card ocupa 85% da largura da tela do celular */
+    }
+    
+    .courses-carousel {
+        gap: 15px; /* Diminui o espaço entre cards no mobile */
+        padding-left: 20px; /* Dá um respiro na lateral esquerda */
+    }
+}
+
+@media (max-width: 480px) {
+    .course-card {
+        min-width: 280px; /* Um pouco menor para caber melhor na tela do celular */
+    }
+}
+
+@media (max-width: 768px) {
+  .courses-carousel {
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    padding-bottom: 10px;
+  }
+
+  .courses-carousel::-webkit-scrollbar {
+    display: none;
+  }
+
+  .courses-track {
+    display: flex;
+    gap: 14px;
+  }
+
+  .course-card {
+    min-width: 75%;
+    scroll-snap-align: start;
+  }
+}
+
+@media (max-width: 768px) {
+  .course-card {
+    min-width: 78%;
+  }
+
+  .courses-carousel {
+    padding-left: 16px;
+  }
+}
+
+@media (max-width: 768px) {
+  .carousel-btn,
+  .insc-prev,
+  .insc-next {
+    display: none;
+  }
+}
+.mec-section {
+  background: #ffffff;
+  padding: 100px 0;
+}
+.mec-section {
+  border-bottom: 1px solid #e9edf3;
+}
+#lista-cursos .container {
+  margin-top: 20px;
+}
+#lista-cursos {
+  position: relative;
+  background: #0b2342; /* mantém seu azul */
+  padding: 100px 0;
+  overflow: hidden;
+}
+
+/* shapes decorativos */
+#lista-cursos::before,
+#lista-cursos::after {
+  content: "";
+  position: absolute;
+  width: 420px;
+  height: 420px;
+  background: rgba(255, 255, 255, 0.089);
+  border-radius: 50%;
+  filter: blur(120px);
+  z-index: 0;
+  animation: floatBg 18s ease-in-out infinite;
+}
+
+
+#lista-cursos::before {
+  top: -120px;
+  left: -120px;
+}
+
+#lista-cursos::after {
+  bottom: -140px;
+  right: -140px;
+}
+
+/* garante que o conteúdo fique acima */
+#lista-cursos > * {
+  position: relative;
+  z-index: 1;
+}

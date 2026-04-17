@@ -1,0 +1,181 @@
+/* QUEM SOMOS */
+.about-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Duas colunas iguais */
+    gap: 50px;
+    align-items: center; /* Centraliza o texto verticalmente em relação à imagem */
+}
+.about-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Divide em duas colunas iguais */
+    gap: 40px;
+    align-items: center;
+}
+.about-text {
+    text-align: left;
+    max-width: 400px;
+}
+.tagline {
+    color: #004aad; /* Use a cor azul da sua logo */
+    font-weight: bold;
+    text-transform: uppercase;
+    display: block;
+    margin-bottom: 10px;
+}
+.image-container {
+    position: relative;
+    border-radius: 15px; /* Bordas arredondadas como na foto */
+    overflow: hidden; /* Garante que a foto não saia da borda */
+    border: 2px solid var(--border);
+    box-shadow: var(--shadow);
+    
+}
+.main-img {
+    width: 100%;
+    display: block;
+}
+/* Ajuste para Celular */
+@media (max-width: 768px) {
+    .about-wrapper {
+        grid-template-columns: 1fr; /* Uma coluna no mobile */
+        text-align: center;
+    }
+    .about-text {
+        text-align: center;
+    }
+    .mec-stamp {
+        width: 80px; /* Um pouco menor no celular */
+    }
+}
+@media (max-width: 768px) {
+    .about-wrapper {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+}
+.about-stats {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #eee; /* Linha sutil para separar o texto dos números */
+}
+.stat-box {
+    display: flex;
+    flex-direction: column;
+}
+.stat-number {
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: #004aad; /* Azul da sua logo */
+    line-height: 1;
+}
+.stat-desc {
+    font-size: 0.9rem;
+    color: #666;
+    font-weight: 500;
+}
+.stat-divider {
+    width: 2px;
+    height: 40px;
+    background-color: #004aad;
+    opacity: 0.2;
+}
+/* No mobile, centraliza os números */
+@media (max-width: 768px) {
+    .about-stats {
+        justify-content: center;
+        border-top: none;
+    }
+}
+
+/* LER MAIS EM QUEM SOMOS  */
+@media (max-width: 768px) {
+    .social-float {
+        bottom: 20px;
+        right: 20px;
+        gap: 10px;
+    }
+    .float-btn {
+        width: 50px;
+        height: 50px;
+        font-size: 25px;
+    }
+    .float-btn .tooltip {
+        display: none; /* Esconde o texto no mobile para não poluir */
+    }
+}
+/* No computador, o botão "Ler mais" não aparece */
+.btn-read-more {
+    display: none;
+    background: none;
+    border: none;
+    color: var(--primary);
+    font-weight: 700;
+    cursor: pointer;
+    margin-top: 10px;
+    text-decoration: underline;
+}
+/* Ajustes para Celular */
+@media (max-width: 768px) {
+    .hide-mobile {
+        display: none;
+    }
+        
+    .more-text {
+        display: none; /* Esconde o texto extra */
+    }
+    
+    .more-text.show {
+        display: inline; /* Mostra quando clicado */
+    }
+
+    .btn-read-more {
+        display: inline-block; /* Mostra o botão apenas no celular */
+    }
+}
+
+.course-card-open {
+    display: flex;
+    background: #fff;
+    border-radius: 12px;
+    margin-bottom: 30px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    overflow: hidden;
+    border: 1px solid #eee;
+}
+
+.course-image {
+    flex: 1;
+    max-width: 350px;
+    background-color: #f1f5f9; /* Fundo suave caso a imagem seja menor */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.course-image img {
+    width: 100%;
+    height: auto; /* Deixa a altura se ajustar à imagem */
+    display: block;
+    object-fit: contain; /* Garante que a imagem inteira apareça sem cortes */
+}
+
+.course-info {
+    flex: 2;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.details-mini {
+    margin: 15px 0 25px;
+    display: flex;
+    gap: 20px;
+    font-size: 0.9rem;
+    color: #64748b;
+}
+
+.details-mini i { color: var(--primary); }
